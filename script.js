@@ -23,8 +23,11 @@ document.addEventListener('DOMContentLoaded', () => {
                 mobileBtn.classList.remove('active');
                 nav.classList.remove('active');
                 document.body.style.overflow = '';
-         
-                // Envoi du formulaire de contact sans quitter la page
+            });
+        });
+    }
+
+    // Envoi du formulaire de contact sans quitter la page
     const contactForm = document.querySelector('.contact-form-direct');
     if (contactForm) {
         contactForm.addEventListener('submit', async (e) => {
@@ -66,4 +69,4 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     }
-
+});
